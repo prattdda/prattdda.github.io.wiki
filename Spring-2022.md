@@ -1,2 +1,2 @@
 Student portfolios:
-[rebecca's example site](https://prattdda.github.io/)
+* [rebecca's example site](https://prattdda.github.io/)
